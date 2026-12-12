@@ -281,6 +281,7 @@ export default function HomePage() {
           <Link href="/gerichte" className="flex-1 text-center text-xs font-black uppercase tracking-wide px-2 py-1.5 rounded-lg border border-blue-500 text-blue-200 hover:bg-blue-800 hover:text-white transition-colors">Gerichte</Link>
           <Link href="/rezepte" className="flex-1 text-center text-xs font-black uppercase tracking-wide px-2 py-1.5 rounded-lg border border-blue-500 text-blue-200 hover:bg-blue-800 hover:text-white transition-colors">Rezepte</Link>
           <Link href="/einkaufsliste" className="flex-1 text-center text-xs font-black uppercase tracking-wide px-2 py-1.5 rounded-lg border border-blue-500 text-blue-200 hover:bg-blue-800 hover:text-white transition-colors">Einkauf</Link>
+          <Link href="/notizen" className="flex-1 text-center text-xs font-black uppercase tracking-wide px-2 py-1.5 rounded-lg border border-blue-500 text-blue-200 hover:bg-blue-800 hover:text-white transition-colors">Notizen</Link>
         </div>
         <div className="flex gap-2">
           <button

@@ -55,3 +55,10 @@ export interface WeekDay {
   mittag: MealPlanEntry | null
   abend: MealPlanEntry | null
 }
+
+export interface Note {
+  id: string
+  content: string
+  created_at: string
+  updated_at: string
+}

@@ -61,3 +61,17 @@ alter table shopping_list_state enable row level security;
 create policy "Alle dürfen lesen" on shopping_list_state for select using (true);
 create policy "Alle dürfen schreiben" on shopping_list_state for insert with check (true);
 create policy "Alle dürfen bearbeiten" on shopping_list_state for update using (true);
+
+-- Notizen (freie Ideen zur Essensplanung)
+create table notes (
+  id uuid primary key default gen_random_uuid(),
+  content text not null,
+  created_at timestamptz default now(),
+  updated_at timestamptz default now()
+);
+
+alter table notes enable row level security;
+create policy "Alle dürfen lesen" on notes for select using (true);
+create policy "Alle dürfen schreiben" on notes for insert with check (true);
+create policy "Alle dürfen bearbeiten" on notes for update using (true);
+create policy "Alle dürfen löschen" on notes for delete using (true);
